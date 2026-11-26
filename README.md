@@ -1,8 +1,6 @@
 ### Hey there, I'm Cauã Bernardino! 
 
-- 🔭 I’m currently working with Python development, CI/CD pipelines and platform automation
-- 🌱 I’m currently improving my skills in static typed languages, like Rust, C++ and Golang
-
+- 🔭 I’m currently working with Platform Development and GenAI Applications.
 
 <a href="https://github.com/cauabernardino">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cauabernardino&show_icons=true&theme=onedark&include_all_commits=true&rank_icon=github"/>
